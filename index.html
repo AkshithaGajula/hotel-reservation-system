@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Reservation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hotel Room Reservation System</h1>
+        <div class="controls">
+            <input type="number" id="num-of-rooms" placeholder="No of Rooms (1-5)" min="1" max="5">
+            <button id="book-btn">Book</button>
+            <button id="reset-btn">Reset</button>
+            <button id="random-btn">Random</button>
+        </div>
+        
+        <div class="hotel-visualization">
+            <div class="lift-shaft">
+                <span>LIFT / STAIRS</span>
+            </div>
+            <div id="hotel-layout" class="hotel-layout">
+                </div>
+        </div>
+
+        <div id="booking-result" class="booking-result">
+            <p>Please enter the number of rooms you want to book.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
